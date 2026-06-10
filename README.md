@@ -2,7 +2,7 @@
 
 # SMART GLOVES
 
-###Assistive Communication System for Speech and Hearing Impaired Individuals
+Assistive Communication System for Speech and Hearing Impaired Individuals
 
 <img src="https://img.shields.io/badge/Status-Under%20Development-orange?style=for-the-badge">
 <img src="https://img.shields.io/badge/Platform-Arduino-blue?style=for-the-badge">
@@ -17,7 +17,7 @@
 
 ---
 
-##About The Project
+About The Project
 
 SMART GLOVES is an assistive communication system designed primarily for individuals who have difficulty speaking or hearing.
 
